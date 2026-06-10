@@ -1,0 +1,9 @@
+{
+  "name": "CargoLoad Planner",
+  "description": "An offline-first, standalone application to generate optimal loading plans for shipping containers. Users can define container types, specify cargo items with various properties, and receive a detailed loading plan with a 3D visualization.",
+  "requestFramePermissions": [],
+  "prompt": "",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
